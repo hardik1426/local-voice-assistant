@@ -10,7 +10,7 @@ A voice assistant that runs on my laptop using a local LLM.
 
 \- Speech to text with faster-whisper
 
-\- Replies from llama3.2:1b through Ollama
+\- Replies from llama3 through Ollama
 
 \- Remembers the conversation while running
 
